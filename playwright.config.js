@@ -8,6 +8,14 @@ export default defineConfig({
 
   workers: 2,
 
+  reporter: [
+    ['list'],
+    ['html', {
+      outputFolder: 'playwright-report',
+      open: 'never',
+    }],
+  ],
+
   use: {
     headless: true,
   },
